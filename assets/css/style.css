@@ -242,6 +242,7 @@ a:hover {
 }
 
 .site-nav a {
+  position: relative;
   display: block;
   padding: 0.5rem 0.75rem;
   border-radius: var(--radius-sm);
@@ -250,14 +251,41 @@ a:hover {
   text-decoration: none;
 }
 
-.site-nav a:hover {
+/* Underline that grows from the left on hover; always shown for the current page. */
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.3rem;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
   color: var(--text);
   background: var(--surface);
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after,
+.site-nav a[aria-current="page"]::after {
+  transform: scaleX(1);
 }
 
 .site-nav a[aria-current="page"] {
   color: var(--accent);
   background: var(--surface);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-nav a::after {
+    transition: transform 0.25s ease;
+  }
 }
 
 .lang-switch {
