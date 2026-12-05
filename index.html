@@ -37,9 +37,40 @@
 
   <main id="main">
     <div class="container">
-      <div class="page-intro">
-        <h1 data-i18n="home.title">Alkhaidar Keneskhan</h1>
-      </div>
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow" data-i18n="home.eyebrow">Hello, I'm</p>
+          <h1 id="hero-title" data-i18n="home.title">Alkhaidar Keneskhan</h1>
+          <p class="lead" data-i18n="home.lead">A 3rd-year Information Systems student at KBTU (Kazakh-British Technical University). My goal is to become an AI/ML Engineer.</p>
+          <div class="btn-row">
+            <a class="btn" href="projects.html" data-i18n="home.ctaProjects">View projects</a>
+            <a class="btn btn-secondary" href="contact.html" data-i18n="home.ctaContact">Contact me</a>
+          </div>
+        </div>
+        <img class="hero-photo" src="assets/img/profile.jpg" width="640" height="800" fetchpriority="high" alt="Alkhaidar Keneskhan smiling and holding a microphone" data-i18n-attr="alt:home.photoAlt">
+      </section>
+
+      <section class="section reveal" aria-labelledby="overview-title">
+        <h2 id="overview-title" data-i18n="home.overviewTitle">On this site</h2>
+        <div class="grid">
+          <a class="card" href="about.html">
+            <h3 data-i18n="nav.about">About</h3>
+            <p class="card-muted" data-i18n="home.aboutText">My education and future plans.</p>
+          </a>
+          <a class="card" href="studies.html">
+            <h3 data-i18n="nav.studies">Studies</h3>
+            <p class="card-muted" data-i18n="home.studiesText">Subjects I have completed at KBTU.</p>
+          </a>
+          <a class="card" href="projects.html">
+            <h3 data-i18n="nav.projects">Projects</h3>
+            <p class="card-muted" data-i18n="home.projectsText">A Telegram bot and a machine learning project.</p>
+          </a>
+          <a class="card" href="life.html">
+            <h3 data-i18n="nav.life">Life</h3>
+            <p class="card-muted" data-i18n="home.lifeText">Sports and achievements.</p>
+          </a>
+        </div>
+      </section>
     </div>
   </main>
 
