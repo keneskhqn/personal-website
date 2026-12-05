@@ -410,6 +410,60 @@ a.card:hover {
   text-transform: uppercase;
 }
 
+/* Compact list: one card with rows (name + short line). Used on Studies and Life. */
+.section-tight {
+  margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.section-tight h2 {
+  font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+}
+
+.item-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.item {
+  padding: 0.7rem 0.9rem;
+}
+
+.item + .item {
+  border-top: 1px solid var(--border);
+}
+
+.item-name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.item-text {
+  margin: 0.15rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 720px) {
+  .item {
+    display: grid;
+    grid-template-columns: minmax(12rem, 20rem) 1fr;
+    gap: 1.5rem;
+    align-items: baseline;
+    padding: 0.85rem 1.25rem;
+  }
+
+  .item-text {
+    margin: 0;
+  }
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
