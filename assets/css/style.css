@@ -41,6 +41,8 @@
   --accent: #6ea8ff;
   --accent-strong: #9cc3ff;
   --accent-glow: rgba(110, 168, 255, 0.13); /* soft background glow, keeps text contrast ≥ 7:1 */
+  --accent-border: rgba(110, 168, 255, 0.6);
+  --accent-shadow: rgba(110, 168, 255, 0.45);
   --on-accent: #0f1115;
   --error: #ff8a8a;
 
@@ -375,10 +377,27 @@ main {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .card p:last-child {
   margin-bottom: 0;
+}
+
+/* Hover / keyboard focus: subtle blue border glow (lift is added below when motion is allowed). */
+.card:hover,
+.card:focus-visible,
+.card:focus-within {
+  border-color: var(--accent-border);
+  box-shadow: 0 10px 28px -14px var(--accent-shadow);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover,
+  .card:focus-visible,
+  .card:focus-within {
+    transform: translateY(-3px);
+  }
 }
 
 .card-muted {
@@ -389,12 +408,11 @@ a.card {
   display: block;
   color: inherit;
   text-decoration: none;
-  transition: border-color 0.2s, background-color 0.2s;
 }
 
-a.card:hover {
+a.card:hover,
+a.card:focus-visible {
   background: var(--surface-hover);
-  border-color: var(--accent);
 }
 
 .card-link-label {
