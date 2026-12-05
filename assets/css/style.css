@@ -682,4 +682,25 @@ a.card:hover {
     opacity: 0;
     transform: translateY(16px);
   }
+
+  /* Cards, rows and tiles inside a revealed section follow one after another.
+     "backwards" fill so the animation does not hold transform and block hover effects. */
+  .js .reveal .grid > *,
+  .js .reveal .item-list > *,
+  .js .reveal .tiles > * {
+    opacity: 0;
+  }
+
+  .js .reveal.is-visible .grid > *,
+  .js .reveal.is-visible .item-list > *,
+  .js .reveal.is-visible .tiles > * {
+    opacity: 1;
+    animation: fade-up 0.5s ease 0.1s backwards;
+  }
+
+  .js .reveal.is-visible :nth-child(2) { animation-delay: 0.17s; }
+  .js .reveal.is-visible :nth-child(3) { animation-delay: 0.24s; }
+  .js .reveal.is-visible :nth-child(4) { animation-delay: 0.31s; }
+  .js .reveal.is-visible :nth-child(5) { animation-delay: 0.38s; }
+  .js .reveal.is-visible :nth-child(n + 6) { animation-delay: 0.45s; }
 }
