@@ -103,7 +103,7 @@ window.I18N.ru = {
   "life.football": "Футбол",
   "life.footballText": "Играю с друзьями по выходным.",
   "life.achievementsTitle": "Достижения",
-  "life.ieltsText": "Результат: 6.5",
+  "life.ieltsLabel": "Общий балл IELTS",
 
   /* Contact */
   "contact.meta.title": "Контакты — Кенесхан Алхайдар",

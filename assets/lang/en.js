@@ -103,7 +103,7 @@ window.I18N.en = {
   "life.football": "Football",
   "life.footballText": "Play with friends on weekends.",
   "life.achievementsTitle": "Achievements",
-  "life.ieltsText": "Score: 6.5",
+  "life.ieltsLabel": "IELTS overall band score",
 
   /* Contact */
   "contact.meta.title": "Contact — Alkhaidar Keneskhan",

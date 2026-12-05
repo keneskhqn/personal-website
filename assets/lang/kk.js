@@ -103,7 +103,7 @@ window.I18N.kk = {
   "life.football": "Футбол",
   "life.footballText": "Демалыс күндері достарыммен ойнаймын.",
   "life.achievementsTitle": "Жетістіктер",
-  "life.ieltsText": "Нәтиже: 6.5",
+  "life.ieltsLabel": "IELTS жалпы балы",
 
   /* Contact */
   "contact.meta.title": "Байланыс — Кенесхан Алхайдар",
