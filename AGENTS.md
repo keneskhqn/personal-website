@@ -29,13 +29,25 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 
 ## Content rules
 
-- **Never invent content.** Only facts given by the owner may appear: name, KBTU Information
-  Systems 3rd year, School named after Gani Muratbaev (Taraz), the seven completed subjects,
-  the Telegram bot (FastAPI) and the ML project (Python, NumPy, Pandas, Docker, MLflow), boxing,
-  wrestling, football, IELTS 6.5 (on the Life page under "Achievements"), the goal of becoming an
-  AI/ML Engineer, email `alkhaydar2017@gmail.com`, Telegram `@keneskhqn`.
+- **Never invent content.** Only facts given by the owner may appear:
+  - Name: "Alkhaidar Keneskhan" in English, "Кенесхан Алхайдар" in Kazakh and Russian
+    (inflected inside sentences as the grammar requires).
+  - KBTU, Information Systems, 3rd year; School named after Gani Muratbaev (Taraz).
+  - Completed subjects, in three groups on the Studies page:
+    Programming (Programming Principles 1 and 2, Object-Oriented Programming, Algorithms and
+    Data Structures, Web Development); Mathematics (Calculus 1 and 2, Linear Algebra, Discrete
+    Mathematics); Data, AI and Systems (Databases (SQL), Introduction to Machine Learning,
+    Computer Networks).
+  - Projects: Telegram bot (FastAPI); ML project (Python, NumPy, Pandas, Docker, MLflow).
+  - Life page, "Sports and extracurricular activities": wrestling (trains regularly at QTT
+    Grappling Academy), boxing, football. "Achievements": IELTS 6.5.
+  - Goal: become an AI/ML Engineer. Contact: email `alkhaydar2017@gmail.com`, Telegram
+    `@keneskhqn`.
 - Never add a phone number, address, grades, fake achievements or links to project code.
-- Subject descriptions stay one accurate, neutral sentence each.
+- Subject descriptions: one short, accurate, general line each (about 10 words at most); no
+  invented specific topics.
+- Lists of short items (subjects, activities) use the compact `.item-list` rows, not large
+  cards, and never empty cards.
 
 ## Language rules
 
