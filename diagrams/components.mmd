@@ -1,0 +1,39 @@
+classDiagram
+    class HTMLPage {
+        +pages: index, about, studies, projects, life, contact, 404
+        +data-i18n keys
+    }
+    class Header {
+        +logo
+        +navigation links
+        +language switcher
+        +mobile menu button
+    }
+    class I18n {
+        +currentLang
+        +setLanguage(lang)
+        +applyTranslations()
+    }
+    class TranslationFiles {
+        +en.js
+        +kk.js
+        +ru.js
+    }
+    class MainJS {
+        +toggleMobileMenu()
+        +scrollAnimations()
+    }
+    class StyleCSS {
+        +layout
+        +dark theme
+        +responsive rules
+    }
+    class LocalStorage {
+        +lang
+    }
+    HTMLPage *-- Header
+    HTMLPage --> StyleCSS
+    HTMLPage --> I18n
+    HTMLPage --> MainJS
+    I18n --> TranslationFiles
+    I18n --> LocalStorage

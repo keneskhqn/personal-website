@@ -1,0 +1,21 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as HTML page
+    participant I18n as i18n.js
+    participant Store as localStorage
+    participant Dict as Translation file (kk/ru/en)
+
+    Visitor->>Page: Opens any page
+    Page->>I18n: Initialize
+    I18n->>Store: Read saved language
+    Store-->>I18n: "en" (or default)
+    I18n->>Dict: Load texts for language
+    Dict-->>I18n: Translated strings
+    I18n->>Page: Replace texts, set html lang, set title
+    Visitor->>Page: Clicks "ҚАЗ"
+    Page->>I18n: setLanguage("kk")
+    I18n->>Store: Save "kk"
+    I18n->>Dict: Load Kazakh texts
+    Dict-->>I18n: Kazakh strings
+    I18n->>Page: Update all texts, lang="kk", title
+    Page-->>Visitor: Same page shown in Kazakh
