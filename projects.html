@@ -39,30 +39,56 @@
     <div class="container">
       <div class="page-intro">
         <h1 data-i18n="projects.title">Projects</h1>
-        <p class="lead" data-i18n="projects.lead">Projects I have worked on. Their source code is not published.</p>
+        <p class="lead" data-i18n="projects.lead">Projects I have worked on. Their source code is on GitHub.</p>
       </div>
 
       <section class="section reveal" aria-labelledby="work-title">
         <h2 id="work-title" data-i18n="projects.workTitle">What I have built</h2>
         <div class="grid">
-          <article class="card">
-            <h3 data-i18n="projects.bot.title">Telegram bot</h3>
-            <p class="card-muted" data-i18n="projects.bot.text">A Telegram bot with a backend built on FastAPI.</p>
-            <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:projects.techLabel">
-              <li>Python</li>
-              <li>FastAPI</li>
+          <article class="card project">
+            <p class="eyebrow" data-i18n="projects.solo">Solo project</p>
+            <h3 data-i18n="projects.titanic.title">Titanic Survival Prediction System</h3>
+            <p class="card-muted" data-i18n="projects.titanic.text">A machine learning system that predicts passenger survival with a Random Forest model (about 81% accuracy on the test set).</p>
+            <ul class="feature-list">
+              <li data-i18n="projects.titanic.f1">REST API built with FastAPI and packaged with Docker</li>
+              <li data-i18n="projects.titanic.f2">Experiments and model versions tracked with MLflow</li>
+              <li data-i18n="projects.titanic.f3">Web interface built with Streamlit</li>
+              <li data-i18n="projects.titanic.f4">Scheduled batch prediction pipeline with SQLite</li>
             </ul>
-          </article>
-          <article class="card">
-            <h3 data-i18n="projects.ml.title">Machine learning project</h3>
-            <p class="card-muted" data-i18n="projects.ml.text">A machine learning project built with Python, NumPy and Pandas, using Docker and MLflow.</p>
             <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:projects.techLabel">
               <li>Python</li>
-              <li>NumPy</li>
+              <li>scikit-learn</li>
               <li>Pandas</li>
+              <li>FastAPI</li>
               <li>Docker</li>
               <li>MLflow</li>
+              <li>Streamlit</li>
+              <li>SQLite</li>
             </ul>
+            <p class="project-link">
+              <a class="btn btn-secondary" href="https://github.com/keneskhqn/ml-titanic" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: Titanic Survival Prediction System (opens in a new tab)" data-i18n-attr="aria-label:projects.titanic.link"><span data-i18n="projects.github">View on GitHub</span></a>
+            </p>
+          </article>
+          <article class="card project">
+            <p class="eyebrow" data-i18n="projects.team">Team project, 3 students</p>
+            <h3>PawMatch</h3>
+            <p class="card-muted" data-i18n="projects.pawmatch.text">A pet adoption platform that connects animal shelters with people who want to adopt. Users swipe through animal profiles and manage their matches.</p>
+            <p class="feature-title" data-i18n="projects.myPart">My part</p>
+            <ul class="feature-list">
+              <li data-i18n="projects.pawmatch.f1">REST API endpoints in Django</li>
+              <li data-i18n="projects.pawmatch.f2">Angular pages: profile, shelters and admin panel</li>
+              <li data-i18n="projects.pawmatch.f3">Dark and light theme</li>
+              <li data-i18n="projects.pawmatch.f4">English and Russian translations</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:projects.techLabel">
+              <li>Django</li>
+              <li>Django REST Framework</li>
+              <li>Angular</li>
+              <li>TypeScript</li>
+            </ul>
+            <p class="project-link">
+              <a class="btn btn-secondary" href="https://github.com/keneskhqn/Web-Dev-Project" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: PawMatch (opens in a new tab)" data-i18n-attr="aria-label:projects.pawmatch.link"><span data-i18n="projects.github">View on GitHub</span></a>
+            </p>
           </article>
         </div>
       </section>
@@ -71,11 +97,17 @@
         <h2 id="skills-title" data-i18n="projects.skillsTitle">Skills</h2>
         <ul class="tags">
           <li>Python</li>
-          <li>FastAPI</li>
-          <li>NumPy</li>
+          <li>scikit-learn</li>
           <li>Pandas</li>
+          <li>FastAPI</li>
           <li>Docker</li>
           <li>MLflow</li>
+          <li>Streamlit</li>
+          <li>SQLite</li>
+          <li>Django</li>
+          <li>Django REST Framework</li>
+          <li>Angular</li>
+          <li>TypeScript</li>
         </ul>
       </section>
     </div>
