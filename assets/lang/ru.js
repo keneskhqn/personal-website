@@ -2,7 +2,7 @@
 window.I18N = window.I18N || {};
 window.I18N.ru = {
   /* Shared */
-  "common.name": "Alkhaidar Keneskhan",
+  "common.name": "Кенесхан Алхайдар",
   "common.skip": "Перейти к основному содержимому",
   "common.newTab": " (откроется в новой вкладке)",
   "lang.label": "Язык",
@@ -16,14 +16,14 @@ window.I18N.ru = {
   "nav.contact": "Контакты",
 
   /* Home */
-  "home.meta.title": "Alkhaidar Keneskhan — Главная",
-  "home.meta.description": "Личный сайт Alkhaidar Keneskhan, студента КБТУ по специальности «Информационные системы».",
+  "home.meta.title": "Кенесхан Алхайдар — Главная",
+  "home.meta.description": "Личный сайт Кенесхана Алхайдара, студента КБТУ по специальности «Информационные системы».",
   "home.eyebrow": "Привет, я",
-  "home.title": "Alkhaidar Keneskhan",
+  "home.title": "Кенесхан Алхайдар",
   "home.lead": "Студент 3 курса специальности «Информационные системы» в КБТУ (Казахстанско-Британский технический университет). Моя цель — стать AI/ML-инженером.",
   "home.ctaProjects": "Смотреть проекты",
   "home.ctaContact": "Связаться",
-  "home.photoAlt": "Alkhaidar Keneskhan улыбается и держит микрофон",
+  "home.photoAlt": "Кенесхан Алхайдар улыбается и держит микрофон",
   "home.overviewTitle": "Что есть на сайте",
   "home.aboutText": "Моё образование и планы на будущее.",
   "home.studiesText": "Предметы, которые я прошёл в КБТУ.",
@@ -31,10 +31,10 @@ window.I18N.ru = {
   "home.lifeText": "Спорт и достижения.",
 
   /* About */
-  "about.meta.title": "Обо мне — Alkhaidar Keneskhan",
-  "about.meta.description": "Об Alkhaidar Keneskhan: образование и планы на будущее.",
+  "about.meta.title": "Обо мне — Кенесхан Алхайдар",
+  "about.meta.description": "О Кенесхане Алхайдаре: образование и планы на будущее.",
   "about.title": "Обо мне",
-  "about.lead": "Я Alkhaidar Keneskhan, студент 3 курса специальности «Информационные системы» в КБТУ. Интересуюсь машинным обучением.",
+  "about.lead": "Я Кенесхан Алхайдар, студент 3 курса специальности «Информационные системы» в КБТУ. Интересуюсь машинным обучением.",
   "about.educationTitle": "Образование",
   "about.universityLabel": "Университет",
   "about.universityName": "Казахстанско-Британский технический университет (КБТУ)",
@@ -46,8 +46,8 @@ window.I18N.ru = {
   "about.plansText": "Моя цель — стать AI/ML-инженером.",
 
   /* Studies */
-  "studies.meta.title": "Учёба — Alkhaidar Keneskhan",
-  "studies.meta.description": "Предметы, пройденные Alkhaidar Keneskhan в КБТУ.",
+  "studies.meta.title": "Учёба — Кенесхан Алхайдар",
+  "studies.meta.description": "Предметы, пройденные Кенесханом Алхайдаром в КБТУ.",
   "studies.title": "Учёба",
   "studies.lead": "Предметы, которые я прошёл по программе «Информационные системы» в КБТУ.",
   "studies.completedTitle": "Пройденные предметы",
@@ -67,8 +67,8 @@ window.I18N.ru = {
   "studies.ml.text": "Базовые методы машинного обучения для регрессии и классификации, обучение и оценка моделей.",
 
   /* Projects */
-  "projects.meta.title": "Проекты — Alkhaidar Keneskhan",
-  "projects.meta.description": "Проекты и навыки Alkhaidar Keneskhan.",
+  "projects.meta.title": "Проекты — Кенесхан Алхайдар",
+  "projects.meta.description": "Проекты и навыки Кенесхана Алхайдара.",
   "projects.title": "Проекты",
   "projects.lead": "Проекты, над которыми я работал. Их исходный код не опубликован.",
   "projects.workTitle": "Что я сделал",
@@ -80,8 +80,8 @@ window.I18N.ru = {
   "projects.skillsTitle": "Навыки",
 
   /* Life */
-  "life.meta.title": "Жизнь — Alkhaidar Keneskhan",
-  "life.meta.description": "Спорт, достижения и жизнь вне учёбы Alkhaidar Keneskhan.",
+  "life.meta.title": "Жизнь — Кенесхан Алхайдар",
+  "life.meta.description": "Спорт, достижения и жизнь вне учёбы Кенесхана Алхайдара.",
   "life.title": "Жизнь",
   "life.lead": "Чем я занимаюсь вне учёбы.",
   "life.sportsTitle": "Спорт",
@@ -92,8 +92,8 @@ window.I18N.ru = {
   "life.ieltsText": "Результат: 6.5",
 
   /* Contact */
-  "contact.meta.title": "Контакты — Alkhaidar Keneskhan",
-  "contact.meta.description": "Как связаться с Alkhaidar Keneskhan по электронной почте или в Telegram.",
+  "contact.meta.title": "Контакты — Кенесхан Алхайдар",
+  "contact.meta.description": "Как связаться с Кенесханом Алхайдаром по электронной почте или в Telegram.",
   "contact.title": "Контакты",
   "contact.lead": "Проще всего связаться со мной по электронной почте или в Telegram.",
   "contact.linksTitle": "Связаться",
@@ -117,7 +117,7 @@ window.I18N.ru = {
   "contact.form.error.messageShort": "Сообщение должно содержать не менее 10 символов.",
 
   /* 404 */
-  "notfound.meta.title": "Страница не найдена — Alkhaidar Keneskhan",
+  "notfound.meta.title": "Страница не найдена — Кенесхан Алхайдар",
   "notfound.meta.description": "Запрошенная страница не существует.",
   "notfound.title": "Страница не найдена",
   "notfound.lead": "Страница, которую вы ищете, не существует или была перемещена.",
