@@ -83,7 +83,7 @@ window.I18N.kk = {
   "projects.meta.description": "Кенесхан Алхайдардың жобалары мен дағдылары.",
   "projects.title": "Жобалар",
   "projects.lead": "Мен жұмыс істеген жобалар. Олардың бастапқы коды жарияланбаған.",
-  "projects.workTitle": "Не жасадым",
+  "projects.workTitle": "Жасаған жобаларым",
   "projects.bot.title": "Telegram-бот",
   "projects.bot.text": "Серверлік бөлігі FastAPI негізінде жасалған Telegram-бот.",
   "projects.ml.title": "Машиналық оқыту жобасы",
