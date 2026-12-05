@@ -1,0 +1,100 @@
+# AGENTS.md
+
+Rules for anyone (human or AI agent) who changes this repository.
+
+## Scope
+
+Static personal website of Alkhaidar Keneskhan in Kazakh (`kk`), Russian (`ru`) and English
+(`en`). Plain HTML/CSS/JS, no framework, no build step, no backend. Hosted on InfinityFree
+(files uploaded to `htdocs/`), served over HTTPS.
+
+Pages: `index.html` (Home), `about.html`, `studies.html`, `projects.html`, `life.html`,
+`contact.html`, `404.html`.
+
+## File structure
+
+```
+*.html                     One file per page
+.htaccess                  HTTPS redirect, ErrorDocument 404, security headers (CSP), caching
+assets/css/style.css       The only stylesheet; design tokens in :root
+assets/js/boot.js          <head>: adds .js class, hides page while saved language loads (1 s timeout)
+assets/js/i18n.js          setLanguage(), applyTranslations(), t(); exposes window.i18n
+assets/js/main.js          toggleMobileMenu(), scrollAnimations(), footer year
+assets/js/contact.js       Contact form validation + mailto: (loaded only on contact.html)
+assets/lang/{en,kk,ru}.js  window.I18N.<lang> = { "key": "text" }
+assets/fonts/              Inter woff2 (latin, cyrillic, cyrillic-ext) + OFL.txt
+assets/img/                profile.jpg, favicon.svg
+diagrams/                  Mermaid diagrams (components, language switch sequence)
+```
+
+## Content rules
+
+- **Never invent content.** Only facts given by the owner may appear: name, KBTU Information
+  Systems 3rd year, School named after Gani Muratbaev (Taraz), the seven completed subjects,
+  the Telegram bot (FastAPI) and the ML project (Python, NumPy, Pandas, Docker, MLflow), boxing,
+  wrestling, football, IELTS 6.5 (on the Life page under "Achievements"), the goal of becoming an
+  AI/ML Engineer, email `alkhaydar2017@gmail.com`, Telegram `@keneskhqn`.
+- Never add a phone number, address, grades, fake achievements or links to project code.
+- Subject descriptions stay one accurate, neutral sentence each.
+
+## Language rules
+
+- **All three languages are always updated together.** Every key exists in `en.js`, `kk.js` and
+  `ru.js`, with no missing, extra or empty values.
+- Every visible text, nav label, button, page `<title>`, meta description, `alt` and
+  `aria-label` has a key. Text: `data-i18n="key"`. Attributes: `data-i18n-attr="attr:key"`
+  (several separated by `;`).
+- The HTML contains the English text as a no-JS fallback. It must equal the value in `en.js`.
+- Elements with `data-i18n` contain plain text only (no nested tags), because their
+  `textContent` is replaced.
+- Key naming: `<page>.<name>` (e.g. `about.plansTitle`), shared keys under `common.`, `nav.`,
+  `lang.`; page title and description under `<page>.meta.title` / `<page>.meta.description`.
+- Files are UTF-8. Language codes: `kk`, `ru`, `en`. Default language: English. The choice is
+  stored in `localStorage` under `lang` (the only stored data).
+
+## HTML and CSS conventions
+
+- Header, nav, language switcher and footer are **copied into every page** (no build step; the
+  menu must work without JavaScript). Any change to them must be made in all 7 HTML files.
+- The current page's nav link has `aria-current="page"` written in the HTML.
+- `404.html` uses root-relative paths (`/assets/...`, `/index.html`) because it can be served at
+  any URL depth. Other pages use relative paths.
+- Semantic elements: `header`, `nav`, `main#main`, `section` (with `aria-labelledby`), `footer`.
+  One `h1` per page.
+- Colours only via the CSS variables in `:root`. One accent colour (`--accent`).
+- Elements that should fade in get `class="reveal"`; motion is off for
+  `prefers-reduced-motion: reduce`.
+- Features that need JS are hidden or inactive without the `.js` class on `<html>`.
+
+## JavaScript conventions
+
+- Plain ES5-compatible JS in IIFEs with `"use strict"`, no libraries, no inline scripts or
+  inline styles (the CSP in `.htaccess` blocks them).
+- Load order at the end of `<body>`: `lang/en.js`, `lang/kk.js`, `lang/ru.js`, `js/i18n.js`,
+  `js/main.js`, then page scripts.
+- After a language change `i18n.js` fires `i18n:change` on `document`; scripts with dynamic
+  text listen to it.
+- No network requests, cookies, analytics, trackers or third-party resources. External links use
+  `target="_blank" rel="noopener noreferrer"` and a translated "opens in a new tab" hint.
+- No unused code, keys or files.
+
+## Acceptance criteria
+
+1. All 7 pages render from 360 px to 1920 px with no horizontal scroll.
+2. On narrow screens the nav collapses into the ☰ button (`aria-expanded` updates, Escape
+   closes it). Without JS the nav is shown expanded.
+3. Switching ҚАЗ / РУС / ENG updates every text, `<html lang>`, `<title>` and the meta
+   description, keeps the visitor on the same page, and is remembered on other pages.
+4. Every key exists in all three language files; the HTML English text equals `en.js`.
+5. Keyboard: everything reachable with Tab, visible focus outline, skip link works.
+6. Text contrast is at least 4.5:1 on its background.
+7. Images have translated `alt` text; icon-only buttons have translated `aria-label`.
+8. Contact form validates name, email and message with translated errors; a valid submit opens
+   a `mailto:` link and sends nothing to a server. The privacy statement is shown in all
+   languages.
+9. No console errors. No requests to other hosts.
+10. Unknown URLs on the live site show `404.html`; `http://` redirects to `https://`.
+
+## Commits
+
+Small, focused commits with a clear message. Do not add co-author or tool attribution lines.
