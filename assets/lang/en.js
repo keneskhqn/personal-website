@@ -27,7 +27,7 @@ window.I18N.en = {
   "home.overviewTitle": "On this site",
   "home.aboutText": "My education and future plans.",
   "home.studiesText": "Subjects I have completed at KBTU.",
-  "home.projectsText": "A Telegram bot and a machine learning project.",
+  "home.projectsText": "A machine learning system and a pet adoption platform.",
   "home.lifeText": "Sports and achievements.",
 
   /* About */

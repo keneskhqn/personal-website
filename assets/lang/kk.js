@@ -27,7 +27,7 @@ window.I18N.kk = {
   "home.overviewTitle": "Сайтта не бар",
   "home.aboutText": "Білімім және болашақ жоспарларым.",
   "home.studiesText": "ҚБТУ-да өткен пәндерім.",
-  "home.projectsText": "Telegram-бот және машиналық оқыту жобасы.",
+  "home.projectsText": "Машиналық оқыту жүйесі және жануарларды асырап алу платформасы.",
   "home.lifeText": "Спорт және жетістіктер.",
 
   /* About */

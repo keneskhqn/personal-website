@@ -27,7 +27,7 @@ window.I18N.ru = {
   "home.overviewTitle": "Что есть на сайте",
   "home.aboutText": "Моё образование и планы на будущее.",
   "home.studiesText": "Предметы, которые я прошёл в КБТУ.",
-  "home.projectsText": "Telegram-бот и проект по машинному обучению.",
+  "home.projectsText": "Система машинного обучения и платформа для пристройства животных.",
   "home.lifeText": "Спорт и достижения.",
 
   /* About */
