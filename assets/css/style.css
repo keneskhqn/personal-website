@@ -40,6 +40,7 @@
   --text-muted: #a4abb9;
   --accent: #6ea8ff;
   --accent-strong: #9cc3ff;
+  --accent-glow: rgba(110, 168, 255, 0.13); /* soft background glow, keeps text contrast ≥ 7:1 */
   --on-accent: #0f1115;
   --error: #ff8a8a;
 
@@ -523,10 +524,22 @@ a.card:hover {
 
 /* ---------- Home hero ---------- */
 .hero {
+  position: relative;
+  isolation: isolate;
   display: grid;
   gap: clamp(1.5rem, 5vw, 3rem);
   align-items: center;
   margin-bottom: clamp(3rem, 8vw, 5rem);
+}
+
+/* Soft blue glow behind the hero; stays inside the hero box so it never causes scrolling. */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -3rem 0;
+  z-index: -1;
+  background: radial-gradient(ellipse 60% 55% at 30% 45%, var(--accent-glow), transparent 70%);
+  pointer-events: none;
 }
 
 .hero-photo {
@@ -633,8 +646,34 @@ a.card:hover {
   margin: 0;
 }
 
-/* ---------- Scroll fade-in (only when motion is allowed and JS is running) ---------- */
+/* ---------- Motion (only when the visitor allows it) ---------- */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  /* Hero: staggered fade-up on page load (pure CSS, also works without JS). */
+  .hero .eyebrow,
+  .hero h1,
+  .hero .lead,
+  .hero .btn-row,
+  .hero-photo {
+    animation: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .hero h1 { animation-delay: 0.08s; }
+  .hero .lead { animation-delay: 0.16s; }
+  .hero .btn-row { animation-delay: 0.24s; }
+  .hero-photo { animation-delay: 0.32s; }
+
+  /* Sections fade in when scrolled into view (main.js adds .is-visible). */
   .js .reveal {
     transition: opacity 0.6s ease, transform 0.6s ease;
   }
