@@ -38,16 +38,28 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
     Data Structures, Web Development); Mathematics (Calculus 1 and 2, Linear Algebra, Discrete
     Mathematics); Data, AI and Systems (Databases (SQL), Introduction to Machine Learning,
     Computer Networks).
-  - Projects: Telegram bot (FastAPI); ML project (Python, NumPy, Pandas, Docker, MLflow).
-  - Life page, "Sports and extracurricular activities": wrestling (trains regularly at QTT
-    Grappling Academy), boxing, football. "Achievements": IELTS 6.5.
+  - Projects (no others; the Telegram bot was removed):
+    - "Titanic Survival Prediction System", solo project: Random Forest model (about 81% test
+      accuracy), REST API with FastAPI, Docker, MLflow tracking, Streamlit interface, scheduled
+      batch prediction pipeline with SQLite. Tags: Python, scikit-learn, Pandas, FastAPI,
+      Docker, MLflow, Streamlit, SQLite. Code: <https://github.com/keneskhqn/ml-titanic>.
+    - "PawMatch", team project of 3 students: pet adoption platform (shelters and adopters,
+      swiping through animal profiles, managing matches). The owner's part: REST API endpoints
+      in Django; Angular pages (profile, shelters, admin panel); dark/light theme; English and
+      Russian translations. Tags: Django, Django REST Framework, Angular, TypeScript. Code:
+      <https://github.com/keneskhqn/Web-Dev-Project>. Never name the teammates.
+    - The Skills list on the Projects page is exactly the union of the project tags.
+  - Life page, "Sports and extracurricular activities": wrestling (regularly trains at QTT
+    Grappling Academy), boxing (no description given), football (plays with friends on
+    weekends). "Achievements": IELTS overall band score 6.5.
   - Goal: become an AI/ML Engineer. Contact: email `alkhaydar2017@gmail.com`, Telegram
     `@keneskhqn`.
-- Never add a phone number, address, grades, fake achievements or links to project code.
+- Never add a phone number, address, grades or fake achievements. The only project links are
+  the two GitHub repositories above.
 - Subject descriptions: one short, accurate, general line each (about 10 words at most); no
   invented specific topics.
-- Lists of short items (subjects, activities) use the compact `.item-list` rows, not large
-  cards, and never empty cards.
+- Subjects use the compact `.item-list` rows. Sports use `.tiles` (icon + title + optional
+  short line). A single headline number uses `.stat-card`. Never empty cards.
 
 ## Language rules
 
@@ -74,8 +86,12 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - Semantic elements: `header`, `nav`, `main#main`, `section` (with `aria-labelledby`), `footer`.
   One `h1` per page.
 - Colours only via the CSS variables in `:root`. One accent colour (`--accent`).
-- Elements that should fade in get `class="reveal"`; motion is off for
-  `prefers-reduced-motion: reduce`.
+- Elements that should fade in get `class="reveal"`; cards, rows and tiles inside a revealed
+  section stagger in automatically. The hero animates on load. All animation is pure CSS
+  (transform/opacity only) and lives inside `@media (prefers-reduced-motion: no-preference)`.
+- Icons are Lucide (`lucide-static`, ISC, licence in README), pasted as inline SVG with
+  `aria-hidden="true" focusable="false"` and `stroke="currentColor"`. No icon font, no external
+  requests. List any newly used icon in the README.
 - Features that need JS are hidden or inactive without the `.js` class on `<html>`.
 
 ## JavaScript conventions
@@ -87,7 +103,8 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - After a language change `i18n.js` fires `i18n:change` on `document`; scripts with dynamic
   text listen to it.
 - No network requests, cookies, analytics, trackers or third-party resources. External links use
-  `target="_blank" rel="noopener noreferrer"` and a translated "opens in a new tab" hint.
+  `target="_blank" rel="noopener noreferrer"` and a translated "opens in a new tab" hint (in the
+  link text, or in a translated `aria-label` that starts with the visible text).
 - No unused code, keys or files.
 
 ## Acceptance criteria
