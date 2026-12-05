@@ -101,6 +101,21 @@ window.I18N.kk = {
   "contact.privacyTitle": "Құпиялылық",
   "contact.privacyText": "Бұл сайт жеке деректерді жинамайды, сақтамайды және бақыламайды. Мұнда cookie файлдары, аналитика немесе трекерлер қолданылмайды. Браузеріңізде тек таңдалған тіл ғана сақталады. Егер маған электрондық пошта немесе Telegram арқылы жазсаңыз, хатыңыз тек сізге жауап беру үшін қолданылады.",
 
+  /* Contact form */
+  "contact.form.title": "Хабарлама жазу",
+  "contact.form.note": "Форманы жібергенде дайын хабарламасы бар пошта қолданбаңыз ашылады. Ешқандай дерек серверге жіберілмейді.",
+  "contact.form.name": "Атыңыз",
+  "contact.form.email": "Электрондық пошта",
+  "contact.form.message": "Хабарлама",
+  "contact.form.submit": "Пошта қолданбасын ашу",
+  "contact.form.subject": "Сайттан келген хабарлама",
+  "contact.form.status": "Пошта қолданбаңыз қазір ашылуы керек. Ашылмаса, alkhaydar2017@gmail.com мекенжайына жазыңыз.",
+  "contact.form.error.nameRequired": "Атыңызды енгізіңіз.",
+  "contact.form.error.emailRequired": "Электрондық пошта мекенжайыңызды енгізіңіз.",
+  "contact.form.error.emailInvalid": "Дұрыс электрондық пошта мекенжайын енгізіңіз, мысалы: name@example.com.",
+  "contact.form.error.messageRequired": "Хабарлама жазыңыз.",
+  "contact.form.error.messageShort": "Хабарлама кемінде 10 таңбадан тұруы керек.",
+
   /* 404 */
   "notfound.meta.title": "Бет табылмады — Alkhaidar Keneskhan",
   "notfound.meta.description": "Сұралған бет жоқ.",

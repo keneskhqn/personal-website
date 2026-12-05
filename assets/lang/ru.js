@@ -101,6 +101,21 @@ window.I18N.ru = {
   "contact.privacyTitle": "Конфиденциальность",
   "contact.privacyText": "Этот сайт не собирает, не хранит и не отслеживает персональные данные. Он не использует cookie, аналитику или трекеры. В вашем браузере сохраняется только выбранный язык. Если вы напишете мне по электронной почте или в Telegram, ваше сообщение будет использовано только для ответа вам.",
 
+  /* Contact form */
+  "contact.form.title": "Написать сообщение",
+  "contact.form.note": "При отправке формы откроется ваше почтовое приложение с готовым письмом. Никакие данные не отправляются на сервер.",
+  "contact.form.name": "Имя",
+  "contact.form.email": "Электронная почта",
+  "contact.form.message": "Сообщение",
+  "contact.form.submit": "Открыть почтовое приложение",
+  "contact.form.subject": "Сообщение с сайта",
+  "contact.form.status": "Сейчас должно открыться ваше почтовое приложение. Если этого не произошло, напишите на alkhaydar2017@gmail.com.",
+  "contact.form.error.nameRequired": "Пожалуйста, введите ваше имя.",
+  "contact.form.error.emailRequired": "Пожалуйста, введите адрес электронной почты.",
+  "contact.form.error.emailInvalid": "Пожалуйста, введите корректный адрес электронной почты, например name@example.com.",
+  "contact.form.error.messageRequired": "Пожалуйста, введите сообщение.",
+  "contact.form.error.messageShort": "Сообщение должно содержать не менее 10 символов.",
+
   /* 404 */
   "notfound.meta.title": "Страница не найдена — Alkhaidar Keneskhan",
   "notfound.meta.description": "Запрошенная страница не существует.",

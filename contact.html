@@ -56,6 +56,30 @@
         </ul>
       </section>
 
+      <section class="section reveal" aria-labelledby="form-title">
+        <h2 id="form-title" data-i18n="contact.form.title">Write a message</h2>
+        <form class="card contact-form" id="contact-form" action="mailto:alkhaydar2017@gmail.com" method="post" enctype="text/plain">
+          <p class="card-muted" data-i18n="contact.form.note">Sending the form opens your email app with the message ready. Nothing is sent to any server.</p>
+          <div class="field">
+            <label for="cf-name" data-i18n="contact.form.name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="cf-name-error">
+            <p class="field-error" id="cf-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="contact.form.email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="cf-email-error">
+            <p class="field-error" id="cf-email-error"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message" data-i18n="contact.form.message">Message</label>
+            <textarea id="cf-message" name="message" rows="6" required maxlength="1500" aria-describedby="cf-message-error"></textarea>
+            <p class="field-error" id="cf-message-error"></p>
+          </div>
+          <button class="btn" type="submit" data-i18n="contact.form.submit">Open email app</button>
+          <p class="form-status" id="cf-status" role="status"></p>
+        </form>
+      </section>
+
       <section class="section reveal" aria-labelledby="privacy-title">
         <h2 id="privacy-title" data-i18n="contact.privacyTitle">Privacy</h2>
         <div class="card">
@@ -76,5 +100,6 @@
   <script src="assets/lang/ru.js"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
 </body>
 </html>

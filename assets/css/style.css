@@ -510,6 +510,62 @@ a.card:hover {
   font-weight: 600;
 }
 
+.contact-form {
+  max-width: 40rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font: inherit;
+}
+
+.field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  border-color: var(--accent);
+  outline-offset: 1px;
+}
+
+.field [aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+.field-error {
+  min-height: 1.4em;
+  margin: 0.3rem 0 0;
+  color: var(--error);
+  font-size: 0.9rem;
+}
+
+.form-status {
+  margin: 1rem 0 0;
+  color: var(--text-muted);
+}
+
+.form-status:empty {
+  display: none;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   padding-block: 1.5rem;

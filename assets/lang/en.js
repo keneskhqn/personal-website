@@ -101,6 +101,21 @@ window.I18N.en = {
   "contact.privacyTitle": "Privacy",
   "contact.privacyText": "This website does not collect, store or track personal data. It uses no cookies, analytics or trackers. The only information saved in your browser is your selected language. If you contact me by email or Telegram, your message is used only to reply to you.",
 
+  /* Contact form */
+  "contact.form.title": "Write a message",
+  "contact.form.note": "Sending the form opens your email app with the message ready. Nothing is sent to any server.",
+  "contact.form.name": "Name",
+  "contact.form.email": "Email",
+  "contact.form.message": "Message",
+  "contact.form.submit": "Open email app",
+  "contact.form.subject": "Message from the website",
+  "contact.form.status": "Your email app should open now. If it does not, write to alkhaydar2017@gmail.com.",
+  "contact.form.error.nameRequired": "Please enter your name.",
+  "contact.form.error.emailRequired": "Please enter your email address.",
+  "contact.form.error.emailInvalid": "Please enter a valid email address, for example name@example.com.",
+  "contact.form.error.messageRequired": "Please enter a message.",
+  "contact.form.error.messageShort": "The message must be at least 10 characters long.",
+
   /* 404 */
   "notfound.meta.title": "Page not found — Alkhaidar Keneskhan",
   "notfound.meta.description": "The requested page does not exist.",
