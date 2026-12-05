@@ -99,8 +99,9 @@ window.I18N.en = {
   "life.sportsTitle": "Sports and extracurricular activities",
   "life.boxing": "Boxing",
   "life.wrestling": "Wrestling",
-  "life.wrestlingText": "I train regularly at QTT Grappling Academy.",
+  "life.wrestlingText": "Regularly train at QTT Grappling Academy.",
   "life.football": "Football",
+  "life.footballText": "Play with friends on weekends.",
   "life.achievementsTitle": "Achievements",
   "life.ieltsText": "Score: 6.5",
 

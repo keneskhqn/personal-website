@@ -511,6 +511,43 @@ a.card:focus-visible {
   }
 }
 
+/* Tiles: icon + title (+ optional short line). Used for sports on the Life page. */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  padding: 1.25rem;
+}
+
+.tile-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 0.9rem;
+  border-radius: 12px;
+  background: var(--accent-glow);
+  color: var(--accent);
+}
+
+.tile-title {
+  margin: 0;
+}
+
+.tile-text {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;

@@ -101,6 +101,7 @@ window.I18N.kk = {
   "life.wrestling": "Күрес",
   "life.wrestlingText": "QTT Grappling Academy-де тұрақты түрде жаттығамын.",
   "life.football": "Футбол",
+  "life.footballText": "Демалыс күндері достарыммен ойнаймын.",
   "life.achievementsTitle": "Жетістіктер",
   "life.ieltsText": "Нәтиже: 6.5",
 

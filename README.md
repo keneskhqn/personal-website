@@ -91,6 +91,26 @@ does not send data anywhere: it opens the visitor's own email app.
 - **Inter** font by The Inter Project Authors (<https://github.com/rsms/inter>), licensed under
   the SIL Open Font License 1.1. The licence text is in `assets/fonts/OFL.txt`. The font files
   come from the `@fontsource-variable/inter` package (version 5.3.0).
-- **Icons:** none. No icon library is used; the menu button is the Unicode character ☰ and the
-  favicon was made for this site.
+- **Icons:** the sports icons on the Life page (`dumbbell`, `hand-fist`, `football`) are from
+  [Lucide](https://lucide.dev) (`lucide-static` 1.88.0), copied into `life.html` as inline SVG,
+  so nothing is loaded from outside. The menu button is the Unicode character ☰ and the favicon
+  was made for this site. Lucide licence:
+
+  ```
+  ISC License
+
+  Copyright (c) 2026 Lucide Icons and Contributors
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  ```
 - **Content and photo:** © Alkhaidar Keneskhan. All rights reserved.

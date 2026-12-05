@@ -101,6 +101,7 @@ window.I18N.ru = {
   "life.wrestling": "Борьба",
   "life.wrestlingText": "Регулярно тренируюсь в QTT Grappling Academy.",
   "life.football": "Футбол",
+  "life.footballText": "Играю с друзьями по выходным.",
   "life.achievementsTitle": "Достижения",
   "life.ieltsText": "Результат: 6.5",
 
