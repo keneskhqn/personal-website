@@ -457,7 +457,7 @@ a.card:focus-visible {
   text-transform: uppercase;
 }
 
-/* Compact list: one card with rows (name + short line). Used on Studies and Life. */
+/* Compact list: plain rows with thin dividers (name + short line). Used on Studies. */
 .section-tight {
   margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
 }
@@ -470,17 +470,12 @@ a.card:focus-visible {
   margin: 0;
   padding: 0;
   list-style: none;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-top: 1px solid var(--border);
 }
 
 .item {
-  padding: 0.7rem 0.9rem;
-}
-
-.item + .item {
-  border-top: 1px solid var(--border);
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
 }
 
 .item-name {
@@ -503,7 +498,7 @@ a.card:focus-visible {
     grid-template-columns: minmax(12rem, 20rem) 1fr;
     gap: 1.5rem;
     align-items: baseline;
-    padding: 0.85rem 1.25rem;
+    padding: 0.85rem 0;
   }
 
   .item-text {
