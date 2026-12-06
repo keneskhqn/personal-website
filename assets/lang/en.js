@@ -23,7 +23,9 @@ window.I18N.en = {
   "home.lead": "A 3rd-year Information Systems student at KBTU (Kazakh-British Technical University). My goal is to become an AI/ML Engineer.",
   "home.linkEmail": "Email",
   "home.photoAlt": "Portrait of Alkhaidar Keneskhan, smiling",
-  "home.bio": "At KBTU I have completed courses in programming, mathematics, data and AI, all listed on the {studies} page. On the {projects} page you can find my machine learning system and a pet adoption platform built in a team. Outside of study I do wrestling, boxing and football; more on the {life} page.",
+  "home.bio": "I'm a 3rd-year Information Systems student at KBTU, focused on machine learning. I have built an {ml} and, together with a team, a web platform for pet adoption. Outside of study I train in {wrestling}.",
+  "home.bioLinkMl": "end-to-end machine learning system",
+  "home.bioLinkWrestling": "wrestling",
 
   /* About */
   "about.meta.title": "About — Alkhaidar Keneskhan",
