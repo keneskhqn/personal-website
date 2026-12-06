@@ -18,7 +18,7 @@ Pages: `index.html` (Home), `about.html`, `studies.html`, `projects.html`, `life
 .htaccess                  HTTPS redirect, ErrorDocument 404, security headers (CSP), caching
 assets/css/style.css       The only stylesheet; design tokens in :root
 assets/js/boot.js          <head>: adds .js class, hides page while saved language loads (1 s timeout)
-assets/js/i18n.js          setLanguage(), applyTranslations(), t(); exposes window.i18n
+assets/js/i18n.js          setLanguage(), applyTranslations() (incl. templates), t(); exposes window.i18n
 assets/js/main.js          toggleMobileMenu(), scrollAnimations(), footer year
 assets/js/contact.js       Contact form validation + mailto: (loaded only on contact.html)
 assets/lang/{en,kk,ru}.js  window.I18N.<lang> = { "key": "text" }
@@ -32,7 +32,9 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - **Never invent content.** Only facts given by the owner may appear:
   - Name: "Alkhaidar Keneskhan" in English, "Кенесхан Алхайдар" in Kazakh and Russian
     (inflected inside sentences as the grammar requires).
-  - KBTU, Information Systems, 3rd year; School named after Gani Muratbaev (Taraz).
+  - KBTU, Information Systems, 3rd year (2024 – present); School named after Gani Muratbaev,
+    Taraz (2013 – 2024).
+  - Links: GitHub <https://github.com/keneskhqn>, email, Telegram.
   - Completed subjects, in three groups on the Studies page:
     Programming (Programming Principles 1 and 2, Object-Oriented Programming, Algorithms and
     Data Structures, Web Development); Mathematics (Calculus 1 and 2, Linear Algebra, Discrete
@@ -58,8 +60,11 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
   the two GitHub repositories above.
 - Subject descriptions: one short, accurate, general line each (about 10 words at most); no
   invented specific topics.
-- Subjects use the compact `.item-list` rows. Sports use `.tiles` (icon + title + optional
-  short line). A single headline number uses `.stat-card`. Never empty cards.
+- Style: restrained and text-first (like karpathy.ai / lexfridman.com). Prefer plain text,
+  thin dividers and whitespace over boxes. Cards (`.card`) are used only for the Life sports
+  `.tiles` and the IELTS `.stat-card`. Subjects use `.item-list` rows, projects are plain
+  `.project` entries, education is a `.timeline`, single paragraphs use `.prose`. Never empty
+  cards.
 
 ## Language rules
 
@@ -71,6 +76,10 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - The HTML contains the English text as a no-JS fallback. It must equal the value in `en.js`.
 - Elements with `data-i18n` contain plain text only (no nested tags), because their
   `textContent` is replaced.
+- A sentence with inline links uses `data-i18n-template="key"`: the value contains `{slot}`
+  placeholders, and each link inside the element has `data-slot="slot"` plus its own
+  `data-i18n` for its text. Each language writes the whole sentence, so word order can differ
+  (see `home.bio`).
 - Key naming: `<page>.<name>` (e.g. `about.plansTitle`), shared keys under `common.`, `nav.`,
   `lang.`; page title and description under `<page>.meta.title` / `<page>.meta.description`.
 - Files are UTF-8. Language codes: `kk`, `ru`, `en`. Default language: English. The choice is
@@ -89,6 +98,9 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - Elements that should fade in get `class="reveal"`; cards, rows and tiles inside a revealed
   section stagger in automatically. The hero animates on load. All animation is pure CSS
   (transform/opacity only) and lives inside `@media (prefers-reduced-motion: no-preference)`.
+- Home hero: square portrait (`profile.jpg`, 400×400, ≤ 60 KB, no metadata) shown as a circle,
+  110 px above the name on mobile and 200 px beside it from 760 px; name, intro and the
+  GitHub / email / Telegram links must fit on the first mobile screen.
 - Icons are Lucide (`lucide-static`, ISC, licence in README), pasted as inline SVG with
   `aria-hidden="true" focusable="false"` and `stroke="currentColor"`. No icon font, no external
   requests. List any newly used icon in the README.

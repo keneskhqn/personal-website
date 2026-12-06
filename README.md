@@ -19,7 +19,7 @@ assets/
   js/contact.js            Contact form validation and mailto: (contact page only)
   lang/en.js kk.js ru.js   All texts, one file per language
   fonts/                   Inter (self-hosted) + OFL.txt licence
-  img/profile.jpg          Profile photo (640×800, compressed)
+  img/profile.jpg          Profile photo (square 400×400, compressed)
   img/favicon.svg          Favicon with the initials "AK"
 diagrams/                  Mermaid diagrams of the components and the language switch
 AGENTS.md                  Rules for anyone (human or AI) editing the project
@@ -56,8 +56,8 @@ The header, navigation and footer are copied into every page (there is no build 
 menu must work without JavaScript). A change to them must be made in all 7 HTML files. In
 `404.html` all links and asset paths start with `/`.
 
-To change the photo, replace `assets/img/profile.jpg` with a JPEG of about 640×800 pixels,
-ideally under 100 KB.
+To change the photo, replace `assets/img/profile.jpg` with a square JPEG (400×400 pixels,
+face centred, under 60 KB). It is shown as a circle.
 
 ## Deploy to InfinityFree
 
@@ -91,9 +91,10 @@ does not send data anywhere: it opens the visitor's own email app.
 - **Inter** font by The Inter Project Authors (<https://github.com/rsms/inter>), licensed under
   the SIL Open Font License 1.1. The licence text is in `assets/fonts/OFL.txt`. The font files
   come from the `@fontsource-variable/inter` package (version 5.3.0).
-- **Icons:** the sports icons on the Life page (`dumbbell`, `hand-fist`, `football`) are from
-  [Lucide](https://lucide.dev) (`lucide-static` 1.88.0), copied into `life.html` as inline SVG,
-  so nothing is loaded from outside. The menu button is the Unicode character ☰ and the favicon
+- **Icons:** the sports icons on the Life page (`dumbbell`, `hand-fist`, `football`) and the
+  link icons on the Home page (`git-branch`, `mail`, `send`) are from
+  [Lucide](https://lucide.dev) (`lucide-static` 1.88.0), copied into the pages as inline SVG,
+  so nothing is loaded from outside. Lucide has no brand logos, so GitHub uses `git-branch`. The menu button is the Unicode character ☰ and the favicon
   was made for this site. Lucide licence:
 
   ```
