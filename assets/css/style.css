@@ -511,6 +511,59 @@ a.card:focus-visible {
   }
 }
 
+/* Plain text block with a comfortable reading width. */
+.prose {
+  max-width: 44rem;
+  margin: 0;
+}
+
+/* Vertical timeline: thin line with dots, newest first (About page). */
+.timeline {
+  max-width: 44rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 2rem 1.75rem;
+  border-left: 1px solid var(--border-control);
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+  border-left-color: transparent;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: -6px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.timeline-date {
+  margin: 0 0 0.2rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-title {
+  margin: 0 0 0.2rem;
+}
+
+.timeline-text {
+  margin: 0;
+  color: var(--text-muted);
+}
+
 /* Project cards: link button pinned to the bottom so cards in a row line up. */
 .project {
   display: flex;
@@ -875,13 +928,15 @@ a.card:focus-visible {
      "backwards" fill so the animation does not hold transform and block hover effects. */
   .js .reveal .grid > *,
   .js .reveal .item-list > *,
-  .js .reveal .tiles > * {
+  .js .reveal .tiles > *,
+  .js .reveal .timeline > * {
     opacity: 0;
   }
 
   .js .reveal.is-visible .grid > *,
   .js .reveal.is-visible .item-list > *,
-  .js .reveal.is-visible .tiles > * {
+  .js .reveal.is-visible .tiles > *,
+  .js .reveal.is-visible .timeline > * {
     opacity: 1;
     animation: fade-up 0.5s ease 0.1s backwards;
   }
