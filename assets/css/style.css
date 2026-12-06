@@ -707,22 +707,10 @@ main {
 
 /* ---------- Home hero ---------- */
 .hero {
-  position: relative;
-  isolation: isolate;
   display: grid;
   gap: 1.25rem clamp(2rem, 5vw, 3.5rem);
   align-items: center;
   margin-bottom: clamp(2.5rem, 6vw, 3.5rem);
-}
-
-/* Soft blue glow behind the hero; stays inside the hero box so it never causes scrolling. */
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: -3rem 0;
-  z-index: -1;
-  background: radial-gradient(ellipse 55% 60% at 20% 50%, var(--accent-glow), transparent 70%);
-  pointer-events: none;
 }
 
 /* Small round portrait: above the name on mobile, beside it on wider screens. */
