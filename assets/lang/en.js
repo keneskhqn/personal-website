@@ -105,6 +105,7 @@ window.I18N.en = {
   "life.lead": "What I do outside of study.",
   "life.sportsTitle": "Sports and extracurricular activities",
   "life.boxing": "Boxing",
+  "life.boxingText": "Train boxing alongside wrestling.",
   "life.wrestling": "Wrestling",
   "life.wrestlingText": "Regularly train at QTT Grappling Academy.",
   "life.football": "Football",

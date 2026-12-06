@@ -105,6 +105,7 @@ window.I18N.ru = {
   "life.lead": "Чем я занимаюсь вне учёбы.",
   "life.sportsTitle": "Спорт и внеучебная деятельность",
   "life.boxing": "Бокс",
+  "life.boxingText": "Параллельно с борьбой занимаюсь боксом.",
   "life.wrestling": "Борьба",
   "life.wrestlingText": "Регулярно тренируюсь в QTT Grappling Academy.",
   "life.football": "Футбол",

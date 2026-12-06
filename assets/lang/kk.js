@@ -105,6 +105,7 @@ window.I18N.kk = {
   "life.lead": "Оқудан тыс уақытта немен айналысамын.",
   "life.sportsTitle": "Спорт және сабақтан тыс іс-шаралар",
   "life.boxing": "Бокс",
+  "life.boxingText": "Күреспен қатар бокспен де айналысамын.",
   "life.wrestling": "Күрес",
   "life.wrestlingText": "QTT Grappling Academy-де тұрақты түрде жаттығамын.",
   "life.football": "Футбол",
