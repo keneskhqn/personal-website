@@ -53,9 +53,11 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
     - The Skills list on the Projects page is exactly the union of the project tags.
   - Home page, below the hero: a 2–3 sentence bio about the owner that does not repeat the
     hero intro (no "3rd-year student at KBTU"; not about the pages: ML focus, the end-to-end ML system and the team web platform, wrestling) with at most two
-    inline links; "Featured project" = Titanic Survival Prediction System (short summary,
-    its tags, GitHub link, link to Projects); "Skills" row = Python, scikit-learn, Pandas,
-    FastAPI, Docker, MLflow, SQL, Django, Angular.
+    inline links; "Featured project" = Titanic Survival Prediction System (short summary
+    naming the stack, no tag row; GitHub link and link to Projects); "Skills" grouped in
+    `.skill-groups`, one labelled line per category: ML & Data (Python, scikit-learn, Pandas,
+    MLflow), Backend (FastAPI, Django, SQL), Tools (Docker, Git), Frontend (Angular,
+    TypeScript).
   - Life page, "Sports and extracurricular activities": wrestling (regularly trains at QTT
     Grappling Academy), boxing (no description given), football (plays with friends on
     weekends). "Achievements": IELTS overall band score 6.5.

@@ -29,6 +29,10 @@ window.I18N.ru = {
   "home.featuredTitle": "Избранный проект",
   "home.featuredText": "Система машинного обучения, которая предсказывает выживание пассажиров «Титаника» с помощью модели Random Forest (точность около 81%). Работает как REST API на FastAPI в Docker, эксперименты отслеживаются в MLflow.",
   "home.allProjects": "Все проекты",
+  "home.skills.ml": "ML и данные",
+  "home.skills.backend": "Бэкенд",
+  "home.skills.tools": "Инструменты",
+  "home.skills.frontend": "Фронтенд",
 
   /* About */
   "about.meta.title": "Обо мне — Кенесхан Алхайдар",

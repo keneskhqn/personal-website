@@ -29,6 +29,10 @@ window.I18N.en = {
   "home.featuredTitle": "Featured project",
   "home.featuredText": "A machine learning system that predicts Titanic passenger survival with a Random Forest model (about 81% accuracy). It runs as a FastAPI REST API in Docker, with experiments tracked in MLflow.",
   "home.allProjects": "All projects",
+  "home.skills.ml": "ML & Data",
+  "home.skills.backend": "Backend",
+  "home.skills.tools": "Tools",
+  "home.skills.frontend": "Frontend",
 
   /* About */
   "about.meta.title": "About — Alkhaidar Keneskhan",

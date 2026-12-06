@@ -29,6 +29,10 @@ window.I18N.kk = {
   "home.featuredTitle": "Таңдаулы жоба",
   "home.featuredText": "Random Forest моделі арқылы «Титаник» жолаушыларының аман қалуын болжайтын машиналық оқыту жүйесі (дәлдігі шамамен 81%). Docker-дегі FastAPI REST API ретінде жұмыс істейді, эксперименттер MLflow арқылы бақыланады.",
   "home.allProjects": "Барлық жобалар",
+  "home.skills.ml": "ML және деректер",
+  "home.skills.backend": "Бэкенд",
+  "home.skills.tools": "Құралдар",
+  "home.skills.frontend": "Фронтенд",
 
   /* About */
   "about.meta.title": "Мен туралы — Кенесхан Алхайдар",
