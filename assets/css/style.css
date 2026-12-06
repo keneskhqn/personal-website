@@ -668,7 +668,7 @@ a.card:focus-visible {
   position: relative;
   isolation: isolate;
   display: grid;
-  gap: clamp(1.5rem, 5vw, 3rem);
+  gap: 1.25rem clamp(2rem, 5vw, 3.5rem);
   align-items: center;
   margin-bottom: clamp(3rem, 8vw, 5rem);
 }
@@ -679,23 +679,35 @@ a.card:focus-visible {
   position: absolute;
   inset: -3rem 0;
   z-index: -1;
-  background: radial-gradient(ellipse 60% 55% at 30% 45%, var(--accent-glow), transparent 70%);
+  background: radial-gradient(ellipse 55% 60% at 20% 50%, var(--accent-glow), transparent 70%);
   pointer-events: none;
 }
 
+/* Small round portrait: above the name on mobile, beside it on wider screens. */
 .hero-photo {
-  width: min(100%, 320px);
+  width: 110px;
+  height: 110px;
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+.hero .lead {
+  max-width: 40rem;
 }
 
 @media (min-width: 760px) {
   .hero {
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 200px 1fr;
   }
 
   .hero-photo {
-    justify-self: end;
+    width: 200px;
+    height: 200px;
   }
 }
 
@@ -809,10 +821,10 @@ a.card:focus-visible {
     animation: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
 
-  .hero h1 { animation-delay: 0.08s; }
-  .hero .lead { animation-delay: 0.16s; }
-  .hero .btn-row { animation-delay: 0.24s; }
-  .hero-photo { animation-delay: 0.32s; }
+  .hero .eyebrow { animation-delay: 0.08s; }
+  .hero h1 { animation-delay: 0.16s; }
+  .hero .lead { animation-delay: 0.24s; }
+  .hero .btn-row { animation-delay: 0.32s; }
 
   /* Sections fade in when scrolled into view (main.js adds .is-visible). */
   .js .reveal {
