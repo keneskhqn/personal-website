@@ -700,6 +700,33 @@ a.card:focus-visible {
   max-width: 40rem;
 }
 
+/* Plain text links with small icons under the intro (GitHub, email, Telegram). */
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.hero-links a:hover {
+  text-decoration: underline;
+}
+
+.hero-links svg {
+  flex: none;
+}
+
 @media (min-width: 760px) {
   .hero {
     grid-template-columns: 200px 1fr;
@@ -816,7 +843,7 @@ a.card:focus-visible {
   .hero .eyebrow,
   .hero h1,
   .hero .lead,
-  .hero .btn-row,
+  .hero-links,
   .hero-photo {
     animation: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
@@ -824,7 +851,7 @@ a.card:focus-visible {
   .hero .eyebrow { animation-delay: 0.08s; }
   .hero h1 { animation-delay: 0.16s; }
   .hero .lead { animation-delay: 0.24s; }
-  .hero .btn-row { animation-delay: 0.32s; }
+  .hero-links { animation-delay: 0.32s; }
 
   /* Sections fade in when scrolled into view (main.js adds .is-visible). */
   .js .reveal {
