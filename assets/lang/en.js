@@ -23,7 +23,7 @@ window.I18N.en = {
   "home.lead": "A 3rd-year Information Systems student at KBTU (Kazakh-British Technical University). My goal is to become an AI/ML Engineer.",
   "home.ctaProjects": "View projects",
   "home.ctaContact": "Contact me",
-  "home.photoAlt": "Alkhaidar Keneskhan smiling and holding a microphone",
+  "home.photoAlt": "Portrait of Alkhaidar Keneskhan, smiling",
   "home.overviewTitle": "On this site",
   "home.aboutText": "My education and future plans.",
   "home.studiesText": "Subjects I have completed at KBTU.",
