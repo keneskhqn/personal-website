@@ -670,7 +670,7 @@ a.card:focus-visible {
   display: grid;
   gap: 1.25rem clamp(2rem, 5vw, 3.5rem);
   align-items: center;
-  margin-bottom: clamp(3rem, 8vw, 5rem);
+  margin-bottom: clamp(2.5rem, 6vw, 3.5rem);
 }
 
 /* Soft blue glow behind the hero; stays inside the hero box so it never causes scrolling. */
@@ -698,6 +698,14 @@ a.card:focus-visible {
 
 .hero .lead {
   max-width: 40rem;
+}
+
+/* Short bio under the hero, with inline links to other pages. */
+.bio {
+  max-width: 44rem;
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.75;
 }
 
 /* Plain text links with small icons under the intro (GitHub, email, Telegram). */
