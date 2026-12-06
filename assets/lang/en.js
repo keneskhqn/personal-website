@@ -140,6 +140,7 @@ window.I18N.en = {
   /* Contact form */
   "contact.form.title": "Write a message",
   "contact.form.note": "Sending the form opens your email app with the message ready. Nothing is sent to any server.",
+  "contact.form.required": "All fields are required.",
   "contact.form.name": "Name",
   "contact.form.email": "Email",
   "contact.form.message": "Message",

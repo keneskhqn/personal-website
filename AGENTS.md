@@ -122,7 +122,9 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - Icons are Lucide (`lucide-static`, ISC, licence in README), pasted as inline SVG with
   `aria-hidden="true" focusable="false"` and `stroke="currentColor"`. No icon font, no external
   requests. List any newly used icon in the README.
-- Features that need JS are hidden or inactive without the `.js` class on `<html>`.
+- Features that need JS are hidden or inactive without the `.js` class on `<html>`. `main.js`
+  adds `main-ready` when it has run; otherwise `boot.js` removes `.js` after page load, so a
+  failed script never leaves sections hidden or the menu collapsed.
 
 ## JavaScript conventions
 
@@ -156,4 +158,5 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 
 ## Commits
 
-Small, focused commits with a clear message. Do not add co-author or tool attribution lines.
+One commit per request with a clear message: all of a request's changes together, not many
+small commits. Do not add co-author or tool attribution lines.

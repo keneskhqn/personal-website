@@ -1,8 +1,12 @@
 # Apache settings for InfinityFree (upload together with the site into htdocs/)
 
-# --- Encoding ---
+# --- Encoding and file types ---
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .css .js .svg
+AddType font/woff2 .woff2
+
+# --- No folder listings (e.g. /assets/) ---
+Options -Indexes
 
 # --- Custom 404 page ---
 ErrorDocument 404 /404.html
@@ -17,20 +21,25 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # --- Security headers ---
 <IfModule mod_headers.c>
+  # HTTPS only for one day; no includeSubDomains/preload (shared free domain).
+  Header always set Strict-Transport-Security "max-age=86400"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action mailto:; frame-ancestors 'self'"
+
+  # CSS, JS and the language files: the browser checks for a newer version on every visit
+  # (there is no build step that could add version numbers to the file names).
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
 </IfModule>
 
-# --- Caching (no build step, so CSS/JS are cached briefly) ---
+# --- Caching: pages always fresh, fonts and images cached long ---
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType text/html "access plus 0 seconds"
-  ExpiresByType text/css "access plus 1 day"
-  ExpiresByType application/javascript "access plus 1 day"
-  ExpiresByType text/javascript "access plus 1 day"
   ExpiresByType image/jpeg "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
   ExpiresByType font/woff2 "access plus 1 year"

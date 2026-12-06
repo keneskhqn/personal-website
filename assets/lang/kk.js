@@ -140,6 +140,7 @@ window.I18N.kk = {
   /* Contact form */
   "contact.form.title": "Хабарлама жазу",
   "contact.form.note": "Форманы жібергенде дайын хабарламасы бар пошта қолданбаңыз ашылады. Ешқандай дерек серверге жіберілмейді.",
+  "contact.form.required": "Барлық өрістерді толтыру міндетті.",
   "contact.form.name": "Атыңыз",
   "contact.form.email": "Электрондық пошта",
   "contact.form.message": "Хабарлама",

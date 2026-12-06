@@ -140,6 +140,7 @@ window.I18N.ru = {
   /* Contact form */
   "contact.form.title": "Написать сообщение",
   "contact.form.note": "При отправке формы откроется ваше почтовое приложение с готовым письмом. Никакие данные не отправляются на сервер.",
+  "contact.form.required": "Все поля обязательны для заполнения.",
   "contact.form.name": "Имя",
   "contact.form.email": "Электронная почта",
   "contact.form.message": "Сообщение",

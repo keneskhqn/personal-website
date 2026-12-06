@@ -53,4 +53,7 @@
   toggleMobileMenu();
   scrollAnimations();
   updateYear();
+
+  /* Tells boot.js that the menu and the fade-in work, so it keeps the "js" class. */
+  document.documentElement.classList.add("main-ready");
 })();

@@ -78,7 +78,12 @@ face centred, under 60 KB). It is shown as a circle.
    - the contact form opens an email app
 
 If the site shows a "500 Internal Server Error" after uploading `.htaccess`, remove the
-`<IfModule mod_headers.c>` block and try again.
+`Options -Indexes` line and try again; if the error stays, also remove the
+`<IfModule mod_headers.c>` block.
+
+CSS and JavaScript files are sent with `Cache-Control: no-cache`: browsers keep them but check
+for a newer version on every visit, so an upload is visible at once. Fonts and images are cached
+for a long time; give a changed image a new file name.
 
 ## Privacy
 
