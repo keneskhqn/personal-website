@@ -37,61 +37,63 @@
 
   <main id="main">
     <div class="container">
-      <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-photo" src="assets/img/profile.jpg" width="400" height="400" fetchpriority="high" alt="Portrait of Alkhaidar Keneskhan, smiling" data-i18n-attr="alt:home.photoAlt">
-        <div class="hero-text">
-          <p class="eyebrow" data-i18n="home.eyebrow">Hello, I'm</p>
-          <h1 id="hero-title" data-i18n="home.title">Alkhaidar Keneskhan</h1>
-          <p class="lead" data-i18n="home.lead">A 3rd-year Information Systems student at KBTU (Kazakh-British Technical University). My goal is to become an AI/ML Engineer.</p>
-          <!-- Icons: Lucide (ISC licence, see README), embedded inline. -->
-          <ul class="hero-links">
-            <li><a href="https://github.com/keneskhqn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg>GitHub<span class="sr-only" data-i18n="common.newTab"> (opens in a new tab)</span></a></li>
-            <li><a href="mailto:alkhaydar2017@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span data-i18n="home.linkEmail">Email</span></a></li>
-            <li><a href="https://t.me/keneskhqn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/><path d="M20.7 3.3 9.34 14.66"/></svg>Telegram<span class="sr-only" data-i18n="common.newTab"> (opens in a new tab)</span></a></li>
-          </ul>
-        </div>
-      </section>
-
-      <p class="bio reveal" data-i18n-template="home.bio">I'm a 3rd-year Information Systems student at KBTU, focused on machine learning. I have built an <a href="projects.html" data-slot="ml" data-i18n="home.bioLinkMl">end-to-end machine learning system</a> and, together with a team, a web platform for pet adoption. Outside of study I train in <a href="life.html" data-slot="wrestling" data-i18n="home.bioLinkWrestling">wrestling</a>.</p>
-
-      <section class="section reveal" aria-labelledby="featured-title">
-        <h2 id="featured-title" data-i18n="home.featuredTitle">Featured project</h2>
-        <div class="project-list">
-          <article class="project">
-            <h3 data-i18n="projects.titanic.title">Titanic Survival Prediction System</h3>
-            <p class="muted" data-i18n="home.featuredText">A machine learning system that predicts Titanic passenger survival with a Random Forest model (about 81% accuracy). It runs as a FastAPI REST API in Docker, with experiments tracked in MLflow.</p>
-            <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:projects.techLabel">
-              <li>Python</li>
-              <li>scikit-learn</li>
-              <li>Pandas</li>
-              <li>FastAPI</li>
-              <li>Docker</li>
-              <li>MLflow</li>
-              <li>Streamlit</li>
-              <li>SQLite</li>
+      <div class="home-column">
+        <section class="hero" aria-labelledby="hero-title">
+          <img class="hero-photo" src="assets/img/profile.jpg" width="400" height="400" fetchpriority="high" alt="Portrait of Alkhaidar Keneskhan, smiling" data-i18n-attr="alt:home.photoAlt">
+          <div class="hero-text">
+            <p class="eyebrow" data-i18n="home.eyebrow">Hello, I'm</p>
+            <h1 id="hero-title" data-i18n="home.title">Alkhaidar Keneskhan</h1>
+            <p class="lead" data-i18n="home.lead">A 3rd-year Information Systems student at KBTU (Kazakh-British Technical University). My goal is to become an AI/ML Engineer.</p>
+            <!-- Icons: Lucide (ISC licence, see README), embedded inline. -->
+            <ul class="hero-links">
+              <li><a href="https://github.com/keneskhqn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg>GitHub<span class="sr-only" data-i18n="common.newTab"> (opens in a new tab)</span></a></li>
+              <li><a href="mailto:alkhaydar2017@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span data-i18n="home.linkEmail">Email</span></a></li>
+              <li><a href="https://t.me/keneskhqn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/><path d="M20.7 3.3 9.34 14.66"/></svg>Telegram<span class="sr-only" data-i18n="common.newTab"> (opens in a new tab)</span></a></li>
             </ul>
-            <p class="project-link link-row">
-              <a class="text-link" href="https://github.com/keneskhqn/ml-titanic" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: Titanic Survival Prediction System (opens in a new tab)" data-i18n-attr="aria-label:projects.titanic.link"><span data-i18n="projects.github">View on GitHub</span></a>
-              <a class="text-link" href="projects.html" data-i18n="home.allProjects">All projects</a>
-            </p>
-          </article>
-        </div>
-      </section>
+          </div>
+        </section>
 
-      <section class="section reveal" aria-labelledby="skills-title">
-        <h2 id="skills-title" data-i18n="projects.skillsTitle">Skills</h2>
-        <ul class="tags">
-          <li>Python</li>
-          <li>scikit-learn</li>
-          <li>Pandas</li>
-          <li>FastAPI</li>
-          <li>Docker</li>
-          <li>MLflow</li>
-          <li>SQL</li>
-          <li>Django</li>
-          <li>Angular</li>
-        </ul>
-      </section>
+        <p class="bio reveal" data-i18n-template="home.bio">My focus is machine learning. I have built an <a href="projects.html" data-slot="ml" data-i18n="home.bioLinkMl">end-to-end machine learning system</a> and, together with a team, a web platform for pet adoption. Outside of study I train in <a href="life.html" data-slot="wrestling" data-i18n="home.bioLinkWrestling">wrestling</a>.</p>
+
+        <section class="section reveal" aria-labelledby="featured-title">
+          <h2 id="featured-title" data-i18n="home.featuredTitle">Featured project</h2>
+          <div class="project-list">
+            <article class="project">
+              <h3 data-i18n="projects.titanic.title">Titanic Survival Prediction System</h3>
+              <p class="muted" data-i18n="home.featuredText">A machine learning system that predicts Titanic passenger survival with a Random Forest model (about 81% accuracy). It runs as a FastAPI REST API in Docker, with experiments tracked in MLflow.</p>
+              <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:projects.techLabel">
+                <li>Python</li>
+                <li>scikit-learn</li>
+                <li>Pandas</li>
+                <li>FastAPI</li>
+                <li>Docker</li>
+                <li>MLflow</li>
+                <li>Streamlit</li>
+                <li>SQLite</li>
+              </ul>
+              <p class="project-link link-row">
+                <a class="text-link" href="https://github.com/keneskhqn/ml-titanic" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: Titanic Survival Prediction System (opens in a new tab)" data-i18n-attr="aria-label:projects.titanic.link"><span data-i18n="projects.github">View on GitHub</span></a>
+                <a class="text-link" href="projects.html" data-i18n="home.allProjects">All projects</a>
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" aria-labelledby="skills-title">
+          <h2 id="skills-title" data-i18n="projects.skillsTitle">Skills</h2>
+          <ul class="tags">
+            <li>Python</li>
+            <li>scikit-learn</li>
+            <li>Pandas</li>
+            <li>FastAPI</li>
+            <li>Docker</li>
+            <li>MLflow</li>
+            <li>SQL</li>
+            <li>Django</li>
+            <li>Angular</li>
+          </ul>
+        </section>
+      </div>
     </div>
   </main>
 

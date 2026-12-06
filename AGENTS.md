@@ -51,8 +51,8 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
       Russian translations. Tags: Django, Django REST Framework, Angular, TypeScript. Code:
       <https://github.com/keneskhqn/Web-Dev-Project>. Never name the teammates.
     - The Skills list on the Projects page is exactly the union of the project tags.
-  - Home page, below the hero: a 2–3 sentence bio about the owner (not about the pages: ML
-    focus, the end-to-end ML system and the team web platform, wrestling) with at most two
+  - Home page, below the hero: a 2–3 sentence bio about the owner that does not repeat the
+    hero intro (no "3rd-year student at KBTU"; not about the pages: ML focus, the end-to-end ML system and the team web platform, wrestling) with at most two
     inline links; "Featured project" = Titanic Survival Prediction System (short summary,
     its tags, GitHub link, link to Projects); "Skills" row = Python, scikit-learn, Pandas,
     FastAPI, Docker, MLflow, SQL, Django, Angular.
@@ -106,6 +106,9 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - Home hero: square portrait (`profile.jpg`, 400×400, ≤ 60 KB, no metadata) shown as a circle,
   110 px above the name on mobile and 200 px beside it from 760 px; name, intro and the
   GitHub / email / Telegram links must fit on the first mobile screen.
+- Home content sits in `.home-column` (max-width `--measure`, 46rem) so the hero, bio,
+  featured project and skills share the same left and right edges; on wide screens body text
+  there is 1.125rem so lines stay at about 85 characters.
 - Icons are Lucide (`lucide-static`, ISC, licence in README), pasted as inline SVG with
   `aria-hidden="true" focusable="false"` and `stroke="currentColor"`. No icon font, no external
   requests. List any newly used icon in the README.
