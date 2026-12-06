@@ -583,6 +583,13 @@ main {
   margin: 1rem 0 0;
 }
 
+/* Several text links in one line, e.g. "View on GitHub" and "All projects". */
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
 /* Clear text link (e.g. "View on GitHub"). */
 .text-link {
   font-weight: 600;
@@ -733,7 +740,7 @@ main {
 /* Short bio under the hero, with inline links to other pages. */
 .bio {
   max-width: 44rem;
-  margin: 0;
+  margin: 0 0 clamp(2.5rem, 6vw, 4rem);
   font-size: 1.05rem;
   line-height: 1.75;
 }

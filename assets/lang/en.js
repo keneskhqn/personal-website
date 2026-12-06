@@ -26,6 +26,9 @@ window.I18N.en = {
   "home.bio": "I'm a 3rd-year Information Systems student at KBTU, focused on machine learning. I have built an {ml} and, together with a team, a web platform for pet adoption. Outside of study I train in {wrestling}.",
   "home.bioLinkMl": "end-to-end machine learning system",
   "home.bioLinkWrestling": "wrestling",
+  "home.featuredTitle": "Featured project",
+  "home.featuredText": "A machine learning system that predicts Titanic passenger survival with a Random Forest model (about 81% accuracy). It runs as a FastAPI REST API in Docker, with experiments tracked in MLflow.",
+  "home.allProjects": "All projects",
 
   /* About */
   "about.meta.title": "About — Alkhaidar Keneskhan",
