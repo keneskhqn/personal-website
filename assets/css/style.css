@@ -48,7 +48,7 @@
   --radius: 14px;
   --radius-sm: 8px;
   --container: 1100px;
-  --measure: 46rem; /* readable line length (~85 characters of body text on Home) */
+  --measure: 46rem; /* readable column width (Home below 1024px, Projects page) */
   --gutter: clamp(1rem, 4vw, 2rem);
   --header-h: 64px;
 
@@ -779,7 +779,7 @@ main {
     column-gap: 2.5rem;
   }
 
-  /* Slightly larger text on wide screens keeps lines at about 85 characters. */
+  /* Tablet: slightly larger text in the narrower Home column. */
   .bio,
   .home-column .project .muted {
     font-size: 1.125rem;
@@ -788,6 +788,25 @@ main {
   .hero-photo {
     width: 200px;
     height: 200px;
+  }
+}
+
+/* Laptop and desktop: Home uses the full container width, the same edges as the header
+   (logo on the left, language buttons on the right). Larger text keeps long lines readable. */
+@media (min-width: 1024px) {
+  .home-column,
+  .home-column .project-list {
+    max-width: none;
+  }
+
+  .bio,
+  .home-column .project .muted {
+    font-size: 1.15rem;
+    line-height: 1.7;
+  }
+
+  .hero .lead {
+    line-height: 1.7;
   }
 }
 

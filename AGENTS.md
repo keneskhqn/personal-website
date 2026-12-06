@@ -106,9 +106,10 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
 - Home hero: square portrait (`profile.jpg`, 400×400, ≤ 60 KB, no metadata) shown as a circle,
   110 px above the name on mobile and 200 px beside it from 760 px; name, intro and the
   GitHub / email / Telegram links must fit on the first mobile screen.
-- Home content sits in `.home-column` (max-width `--measure`, 46rem) so the hero, bio,
-  featured project and skills share the same left and right edges; on wide screens body text
-  there is 1.125rem so lines stay at about 85 characters.
+- Home content sits in `.home-column`, so the hero, bio, featured project and skills share
+  the same left and right edges. From 1024 px it uses the full container width (aligned with
+  the logo and the language buttons) with body text at 1.15rem / line-height 1.7; below
+  1024 px it is limited to `--measure` (46rem) and mobile is unchanged.
 - Icons are Lucide (`lucide-static`, ISC, licence in README), pasted as inline SVG with
   `aria-hidden="true" focusable="false"` and `stroke="currentColor"`. No icon font, no external
   requests. List any newly used icon in the README.
