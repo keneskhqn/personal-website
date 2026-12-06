@@ -1,6 +1,8 @@
 /* Translations: applies strings from assets/lang/{en,kk,ru}.js to the page.
    - data-i18n="key"                       → element text
    - data-i18n-attr="attr:key;attr2:key2"  → element attributes (alt, aria-label, content, placeholder)
+   - data-i18n-template="key"              → text with {slot} placeholders; the element's children
+                                             with data-slot="slot" (e.g. links) are put in their place
    The selected language is saved in localStorage under "lang". Default: English. */
 (function () {
   "use strict";
@@ -35,7 +37,25 @@
     return Object.prototype.hasOwnProperty.call(fallback, key) ? fallback[key] : null;
   }
 
+  function applyTemplates() {
+    document.querySelectorAll("[data-i18n-template]").forEach(function (el) {
+      var value = t(el.getAttribute("data-i18n-template"));
+      if (value === null) return;
+      var slots = {};
+      el.querySelectorAll("[data-slot]").forEach(function (child) {
+        slots[child.getAttribute("data-slot")] = child;
+      });
+      while (el.firstChild) el.removeChild(el.firstChild);
+      value.split(/(\{\w+\})/).forEach(function (part) {
+        var slot = /^\{\w+\}$/.test(part) ? slots[part.slice(1, -1)] : null;
+        el.appendChild(slot || document.createTextNode(part));
+      });
+    });
+  }
+
   function applyTranslations() {
+    applyTemplates();
+
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var value = t(el.getAttribute("data-i18n"));
       if (value !== null) el.textContent = value;
