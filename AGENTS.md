@@ -59,6 +59,10 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
   - Life page, "Sports and extracurricular activities": wrestling (regularly trains at QTT
     Grappling Academy), boxing (no description given), football (plays with friends on
     weekends). "Achievements": IELTS overall band score 6.5.
+  - Future plans (About page, in this order): short term – an internship in ML / Data
+    Science; while studying – go deeper into deep learning; long term – work as an AI/ML
+    Engineer and build ML systems in production.
+  - About intro is one sentence that does not repeat the Home hero.
   - Goal: become an AI/ML Engineer. Contact: email `alkhaydar2017@gmail.com`, Telegram
     `@keneskhqn`.
 - Never add a phone number, address, grades or fake achievements. The only project links are
@@ -110,6 +114,9 @@ diagrams/                  Mermaid diagrams (components, language switch sequenc
   the same left and right edges. From 1024 px it uses the full container width (aligned with
   the logo and the language buttons) with body text at 1.15rem / line-height 1.7; below
   1024 px it is limited to `--measure` (46rem) and mobile is unchanged.
+- About: `.about-columns` holds Education and Future plans, stacked on mobile/tablet
+  (Education first) and side by side at full container width from 1024 px. Future steps use
+  `.timeline.timeline-future` (outlined dots on a dashed line).
 - Icons are Lucide (`lucide-static`, ISC, licence in README), pasted as inline SVG with
   `aria-hidden="true" focusable="false"` and `stroke="currentColor"`. No icon font, no external
   requests. List any newly used icon in the README.

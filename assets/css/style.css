@@ -532,6 +532,34 @@ main {
   margin: 0 0 0.2rem;
 }
 
+/* Future steps: outlined dots on a dashed line. */
+.timeline-future .timeline-item {
+  border-left-style: dashed;
+}
+
+.timeline-future .timeline-item::before {
+  background: var(--bg);
+  border: 2px solid var(--accent);
+}
+
+/* About: Education and Future plans stacked; side by side from 1024px, full width. */
+@media (min-width: 1024px) {
+  .about-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: clamp(3rem, 6vw, 5rem);
+    align-items: start;
+  }
+
+  .about-columns > .section {
+    margin-bottom: 0;
+  }
+
+  .about-columns .timeline {
+    max-width: none;
+  }
+}
+
 .timeline-text {
   margin: 0;
   color: var(--text-muted);

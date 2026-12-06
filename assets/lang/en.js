@@ -34,7 +34,7 @@ window.I18N.en = {
   "about.meta.title": "About — Alkhaidar Keneskhan",
   "about.meta.description": "About Alkhaidar Keneskhan: education and future plans.",
   "about.title": "About me",
-  "about.lead": "I'm Alkhaidar Keneskhan, a 3rd-year Information Systems student at KBTU, interested in machine learning.",
+  "about.lead": "Here is my path so far and where I am heading next.",
   "about.educationTitle": "Education",
   "about.universityYears": "2024 – present",
   "about.universityName": "Kazakh-British Technical University (KBTU)",
@@ -42,7 +42,12 @@ window.I18N.en = {
   "about.schoolName": "School named after Gani Muratbaev",
   "about.schoolText": "Taraz, Kazakhstan.",
   "about.plansTitle": "Future plans",
-  "about.plansText": "My goal is to become an AI/ML Engineer.",
+  "about.plan1Label": "Short term",
+  "about.plan1": "Get an internship in ML / Data Science",
+  "about.plan2Label": "While studying",
+  "about.plan2": "Go deeper into deep learning",
+  "about.plan3Label": "Long term",
+  "about.plan3": "Work as an AI/ML Engineer and build ML systems in production",
 
   /* Studies */
   "studies.meta.title": "Studies — Alkhaidar Keneskhan",
