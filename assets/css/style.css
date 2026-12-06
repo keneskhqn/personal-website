@@ -559,10 +559,23 @@ a.card:focus-visible {
   color: var(--text-muted);
 }
 
-/* Project cards: link button pinned to the bottom so cards in a row line up. */
+/* Projects: plain stacked entries separated by thin dividers. */
+.project-list {
+  max-width: 46rem;
+}
+
 .project {
-  display: flex;
-  flex-direction: column;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.project:first-child {
+  padding-top: 0.25rem;
+  border-top: 0;
+}
+
+.project h3 {
+  font-size: 1.2rem;
 }
 
 .feature-title {
@@ -590,8 +603,12 @@ a.card:focus-visible {
 }
 
 .project-link {
-  margin-top: auto;
-  padding-top: 1.25rem;
+  margin: 1rem 0 0;
+}
+
+/* Clear text link (e.g. "View on GitHub"). */
+.text-link {
+  font-weight: 600;
 }
 
 /* Tiles: icon + title (+ optional short line). Used for sports on the Life page. */
@@ -924,14 +941,16 @@ a.card:focus-visible {
   .js .reveal .grid > *,
   .js .reveal .item-list > *,
   .js .reveal .tiles > *,
-  .js .reveal .timeline > * {
+  .js .reveal .timeline > *,
+  .js .reveal .project-list > * {
     opacity: 0;
   }
 
   .js .reveal.is-visible .grid > *,
   .js .reveal.is-visible .item-list > *,
   .js .reveal.is-visible .tiles > *,
-  .js .reveal.is-visible .timeline > * {
+  .js .reveal.is-visible .timeline > *,
+  .js .reveal.is-visible .project-list > * {
     opacity: 1;
     animation: fade-up 0.5s ease 0.1s backwards;
   }
